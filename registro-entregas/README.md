@@ -18,3 +18,6 @@ O projeto utiliza apenas módulos nativos do Node.js. Não é necessário execut
 
 ## Observação
 A implementação é didática: demonstra detecção de alterações nos dados, mas não implementa consenso distribuído nem proteção contra um agente que possa recalcular toda a cadeia.
+
+## Autor
+Natália da Silva Fernandes
